@@ -1,26 +1,26 @@
 class August < Formula
   desc "August Cyber defensive security CLI: API/GraphQL/MCP discovery, BYOK autonomous testing, auto-patching, and SARIF CI gates"
   homepage "https://august.so"
-  version "0.6.0"
+  version "0.6.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://api.august.so/releases/cli/v0.6.0/august-aarch64-apple-darwin.tar.gz"
-      sha256 "bdb7cad452407efbd8e6cd5bd94998c82f0313d3428ae1b3fc6af0a347d3a8b7"
+      url "https://api.august.so/releases/cli/v0.6.1/august-aarch64-apple-darwin.tar.gz"
+      sha256 "bf80945ccd4aebebd9d228efcde6b5fae306e31ef3b79150afe5550b563acb8c"
     else
-      url "https://api.august.so/releases/cli/v0.6.0/august-x86_64-apple-darwin.tar.gz"
-      sha256 "7b7ed853e0bb423444d2cebcffb49cf4979a583b9ea35f36c2953175ee037fc5"
+      url "https://api.august.so/releases/cli/v0.6.1/august-x86_64-apple-darwin.tar.gz"
+      sha256 "1c9368781a9c89cf2ded7f950e7c612d581731ff0d148a077a05956e11018f20"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://api.august.so/releases/cli/v0.6.0/august-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "d6d1c8fd4327606a42b85e109eb2150ce1ec00c8d78481ca72c0d7b6da9fd89c"
+      url "https://api.august.so/releases/cli/v0.6.1/august-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b732853eeeaa94166c00267a4132e05079d7455494e8bf2d24c62477d54ba7c8"
     else
-      url "https://api.august.so/releases/cli/v0.6.0/august-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "531cb4450954f5638a97d0febcae969f56ccfa3f7eab6a99e9f28d90d5cc8211"
+      url "https://api.august.so/releases/cli/v0.6.1/august-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "e39283b2c8fbc2ebf844b0e9ce77fa3d26e445554b55e7d5cea94960dc37143a"
     end
   end
 
@@ -29,6 +29,6 @@ class August < Formula
   end
 
   test do
-    assert_match "august 0.6.0", shell_output("#{bin}/august --version")
+    assert_match "august 0.6.1", shell_output("#{bin}/august --version")
   end
 end
