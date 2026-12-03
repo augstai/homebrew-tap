@@ -1,26 +1,26 @@
 class August < Formula
-  desc "August Cyber defensive security CLI: API/GraphQL/MCP discovery, BYOK autonomous testing, auto-patching, and SARIF CI gates"
+  desc "August Cyber defensive security CLI: API/GraphQL/MCP discovery, BYOK autonomous testing, PQC readiness CBOM, auto-patching, and SARIF CI gates"
   homepage "https://august.so"
-  version "0.6.2"
+  version "0.6.3"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://api.august.so/releases/cli/v0.6.2/august-aarch64-apple-darwin.tar.gz"
-      sha256 "ac4cb1970cac4cb4f063961ca95eee48727fdb0e5b50c2ab2a18576ffb2bb349"
+      url "https://github.com/augstai/august-cli/releases/download/v0.6.3/august-aarch64-apple-darwin.tar.gz"
+      sha256 "f31e490b82fcf69aeee505312ba18fbdd0f4877c699aa79812ae3d9d9926aedf"
     else
-      url "https://api.august.so/releases/cli/v0.6.2/august-x86_64-apple-darwin.tar.gz"
-      sha256 "2b3f1728b54d84a6cf01041c0d1a7061350e2a6804f57e7838884883dab5fe78"
+      url "https://github.com/augstai/august-cli/releases/download/v0.6.3/august-x86_64-apple-darwin.tar.gz"
+      sha256 "995cfeaa61008958f133f13471a0093f4d22316fab4e7e803d2c980c749f60c8"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://api.august.so/releases/cli/v0.6.2/august-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "1855efb60812108d75949d8d3c1977cb7c30e37c54f4097391372d391ecf2385"
+      url "https://github.com/augstai/august-cli/releases/download/v0.6.3/august-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "f6432f4f41367ff19b8b7cc70852fa041a1572c36162150a0cbcef6711873648"
     else
-      url "https://api.august.so/releases/cli/v0.6.2/august-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "69cb3731194bd5414d0833303f7da37353a45c3bae9a814dd5928ba01649e63c"
+      url "https://github.com/augstai/august-cli/releases/download/v0.6.3/august-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "714740c2e951ac36687ad833d509b68cfdc24d26a6b251768ac8c25ceed67fcb"
     end
   end
 
@@ -29,6 +29,6 @@ class August < Formula
   end
 
   test do
-    assert_match "august 0.6.2", shell_output("#{bin}/august --version")
+    assert_match "august 0.6.3", shell_output("#{bin}/august --version")
   end
 end
